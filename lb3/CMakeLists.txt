@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+project(lb3)
+add_executable(lb3 main.cpp src/WavFile.cpp src/AudioFinctions.cpp)
+target_include_directories(lb3 PRIVATE include)
