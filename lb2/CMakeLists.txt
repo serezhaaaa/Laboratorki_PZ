@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.10)
+set(CMAKE_CXX_STANDARD 17)
+project(lb2)
+add_executable(lb2 main.cpp src/Circle.cpp src/Group.cpp src/Line.cpp src/Path.cpp src/Polyline.cpp src/Rect.cpp src/SVGDocument.cpp src/SVGDocumentBuilder.cpp src/SVGElement.cpp src/Use.cpp src/Validation.cpp)
+target_compile_features(lb2 PRIVATE cxx_std_17)
+target_include_directories(lb2 PRIVATE include)
